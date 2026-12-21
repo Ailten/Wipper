@@ -2,7 +2,7 @@
 body {
     margin: 0;
     background-color: rgb(3, 14, 32);
-    color: silver;
+    color: white;
     font-family: Arimo;
 }
 
@@ -10,7 +10,7 @@ a{
     color: rgb(164, 255, 235);
 }
 a:hover{
-    color: white;
+    color: rgb(164, 255, 235);
 }
 a:visited{
     color: rgb(69, 241, 204);
