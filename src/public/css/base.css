@@ -1,0 +1,12 @@
+
+body {
+    margin: 0;
+    background-color: rgb(3, 14, 32);
+    color: silver;
+    font-family: Arimo;
+}
+
+@font-face {
+    font-family: Arimo;
+    src: url(public/font/Arimo.ttf);
+}
