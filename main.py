@@ -1,11 +1,13 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.templating import Jinja2Templates
 
 app = FastAPI()
 
-@app.get("/")
-def home():
-    return {"message": "API is running"}
+template = Jinja2Templates(directory='src/views')
 
-@app.get("/status")
-def status():
-    return {"status": "OK"}
+@app.get("/")
+def home(request: Request):
+    """
+    home page.
+    """
+    return template.TemplateResponse(name='index.html', request=request)
