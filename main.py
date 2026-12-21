@@ -24,7 +24,7 @@ def home(request: Request):
     """
     home page.
     """
-    return template.TemplateResponse(name='index.html', request=request)
+    return template.TemplateResponse(name='home.html', request=request)
 
 
 @app.head("/")

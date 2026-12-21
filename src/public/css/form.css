@@ -1,10 +1,39 @@
 
 .form-line{
-    margin: 10px 0;
+    margin: 15px 0;
 }
 .form-line > *{
-    width: 50%;
+    width: calc(50% - 6px);
+}
+.form-line > label{
+    display: inline-block;
+}
+.form-line > input{
+    float: right;
 }
 .form-line.form-single-button-line > *{
     width: 100%;
+}
+
+.slime-form{
+    width: 50%;
+    margin: 0 auto;
+}
+
+
+/* btn */
+button,
+input[type="button"],
+input[type="submit"]{
+    background-color: red;
+    background-image: linear-gradient(to bottom , #289ca8 0%, #2256b9 100%);
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+}
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover{
+    background-image: linear-gradient(to bottom , #36bdb1 0%, #2c8ba8 100%);
+    transform: scale(1.01);
 }

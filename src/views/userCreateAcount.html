@@ -7,19 +7,27 @@
 
 
 {% block body_base %}
-<p>Créer un compte</p>
+<section class="container-auto">
 
-<form>
-    <div class="form-line">
-        <label>email :</label>
-        <input type="email" placeholder="league@mabawl.com"/>
-    </div>
-    <div class="form-line">
-        <label>mot de passe :</label>
-        <input type="password"/>
-    </div>
-    <div class="form-line form-single-button-line">
-        <input type="submit" value="créer"/>
-    </div>
-</form>
+    <h2 class="title-page">Créer un compte</h2>
+
+    <form class="slime-form">
+
+        <div class="form-line">
+            <label for="email">email :</label>
+            <input type="email" placeholder="league@mabawl.com" id="email"/>
+        </div>
+
+        <div class="form-line">
+            <label for="password">mot de passe :</label>
+            <input type="password" id="password"/>
+        </div>
+
+        <div class="form-line form-single-button-line">
+            <input type="submit" value="créer"/>
+        </div>
+
+    </form>
+
+</section>
 {% endblock body_base %}
