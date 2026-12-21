@@ -6,6 +6,16 @@ body {
     font-family: Arimo;
 }
 
+a{
+    color: rgb(164, 255, 235);
+}
+a:hover{
+    color: white;
+}
+a:visited{
+    color: rgb(69, 241, 204);
+}
+
 @font-face {
     font-family: Arimo;
     src: url(public/font/Arimo.ttf);

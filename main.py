@@ -1,6 +1,7 @@
-from fastapi import FastAPI, Request, Response
+from fastapi import FastAPI, Request, Response, APIRouter
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
+import src.controllers as controllers
 
 # fastapi instance.
 app = FastAPI()
@@ -10,6 +11,12 @@ template = Jinja2Templates(directory='src/views')
 
 # set folder public.
 app.mount('/public', StaticFiles(directory='src/public'), name='public')
+
+# include all route controller.
+for item_controller in dir(controllers):
+    item = getattr(controllers, item_controller)
+    if isinstance(item, APIRouter):
+        app.include_router(item)
 
 
 @app.get("/")
