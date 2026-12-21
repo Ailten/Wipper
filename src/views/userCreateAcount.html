@@ -2,9 +2,24 @@
 
 
 {% block head_add_base %}
+<link href="{{ url_for('public', path='/css/form.css') }}" rel="stylesheet"/>
 {% endblock head_add_base %}
 
 
 {% block body_base %}
-<h1>Créer un compte</h1>
+<p>Créer un compte</p>
+
+<form>
+    <div class="form-line">
+        <label>email :</label>
+        <input type="email" placeholder="league@mabawl.com"/>
+    </div>
+    <div class="form-line">
+        <label>mot de passe :</label>
+        <input type="password"/>
+    </div>
+    <div class="form-line form-single-button-line">
+        <input type="submit" value="créer"/>
+    </div>
+</form>
 {% endblock body_base %}

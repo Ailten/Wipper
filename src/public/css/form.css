@@ -1,0 +1,10 @@
+
+.form-line{
+    margin: 10px 0;
+}
+.form-line > *{
+    width: 50%;
+}
+.form-line.form-single-button-line > *{
+    width: 100%;
+}
