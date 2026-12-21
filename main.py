@@ -1,12 +1,11 @@
-from time import sleep
+from fastapi import FastAPI
 
-i = 0
-while True:
-    i+=1
+app = FastAPI()
 
-    sleep(2)
-    print(f'test {i}')
-    if(i == 10):
-        break
+@app.get("/")
+def home():
+    return {"message": "API is running"}
 
-print('end')
+@app.get("/status")
+def status():
+    return {"status": "OK"}
