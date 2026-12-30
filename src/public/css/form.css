@@ -2,17 +2,20 @@
 .form-line{
     margin: 15px 0;
 }
-.form-line > *{
-    width: calc(50% - 6px);
+.form-line:has(> :nth-child(2)):not(:has(> :nth-child(3))){
+    > *{
+        width: calc(50% - 6px);
+    }
+    > label{
+        display: inline-block;
+    }
+    > input{
+        float: right;
+    }
 }
-.form-line > label{
-    display: inline-block;
-}
-.form-line > input{
-    float: right;
-}
-.form-line.form-single-button-line > *{
+.form-line:has(> :nth-child(1)):not(:has(> :nth-child(2))) > *{
     width: 100%;
+    height: 30px;
 }
 
 .slime-form{
@@ -36,4 +39,22 @@ input[type="button"]:hover,
 input[type="submit"]:hover{
     background-image: linear-gradient(to bottom , #36bdb1 0%, #2c8ba8 100%);
     transform: scale(1.01);
+}
+
+
+.line-errors {
+    color: red;
+    text-align: right;
+    margin-top: 0;
+}
+.form-line:has(+ .form-line-under){
+    margin-bottom: 0;
+}
+.form-line-under{
+    margin-bottom: 15px;
+
+    > p{
+        margin: 0;
+        margin-top: 5px;
+    }
 }
