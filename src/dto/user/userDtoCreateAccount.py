@@ -18,6 +18,9 @@ class UserDTOCreateAccount(BaseModel):
         
         if re.search(r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+.[a-zA-Z]{2,}$', value) == None:
             raise ValueError('Invalid parameter format')
+
+        if len(value) > 100:
+            raise ValueError('Invalid parameter format : need to be under 100 characters')
         
         return value
         
